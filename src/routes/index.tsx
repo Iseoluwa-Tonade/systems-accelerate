@@ -15,13 +15,16 @@ import { services, cases } from "@/lib/content";
 import { photos, servicePhotos, casePhotos } from "@/lib/photography";
 import { toolLogos, heroArcLogos, heroArcOpacity } from "@/lib/tool-logos";
 
+const heroImage = "/photos/operations-team.webp";
+const heroSocialImage = `https://www.supertelque.com${heroImage}`;
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:image", content: photos.sky },
-      { name: "twitter:image", content: photos.sky },
+      { property: "og:image", content: heroSocialImage },
+      { name: "twitter:image", content: heroSocialImage },
       { title: "SuperTelque — Grow your business. Not your workload." },
       {
         name: "description",
@@ -340,30 +343,35 @@ function HeroArc() {
               ? {}
               : { left: inset, right: inset, bottom: inset, top: inset, borderRadius: radius }
           }
-          className="absolute inset-0 overflow-hidden bg-blue text-ink-foreground"
+          className="absolute inset-0 overflow-hidden bg-brand-black text-white"
         >
           <img
-            src={photos.sky}
-            alt="Open blue sky above the clouds"
+            src={heroImage}
+            alt="Colleagues mapping an operations workflow around a laptop"
             fetchPriority="high"
-            className="absolute inset-0 h-full w-full object-cover"
+            className="absolute inset-0 h-full w-full object-cover object-[78%_center] md:object-center"
           />
           <div className="absolute inset-0 hero-shade" />
-          <div className="home-hero-copy relative z-10 mx-auto flex max-w-3xl flex-col items-center px-6 pt-[15vh] text-center">
+          <div className="home-hero-copy relative z-10 mx-auto max-w-6xl px-6 pt-[max(105px,17svh)]">
             <Reveal>
-              <p className="eyebrow text-lime">Revenue · Operations · AI</p>
+              <p className="eyebrow text-brand-yellow">Revenue · Operations · AI</p>
             </Reveal>
             <Reveal delay={0.1}>
-              <h1 className="display mt-5">Grow your business. Not your workload.</h1>
+              <h1 className="display mt-5 max-w-2xl">
+                Grow your business. <br className="hidden md:inline" />
+                Not your workload.
+              </h1>
             </Reveal>
             <Reveal delay={0.2}>
-              <p className="mx-auto mt-5 max-w-xl text-ink-foreground/85">
+              <p className="mt-5 max-w-lg text-white/90">
                 We build, automate and manage the sales, customer and back-office processes that
                 keep growing businesses running, without the burden of building another internal
                 department.
               </p>
-              <div className="mt-6 flex flex-wrap justify-center gap-3">
-                <Cta to="/book">Book an Operations Review</Cta>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Cta to="/book" className="bg-brand-yellow text-brand-black hover:bg-white">
+                  Book an Operations Review
+                </Cta>
                 <Cta to="/services" tone="ghost-light" className="hidden sm:inline-flex">
                   View services
                 </Cta>

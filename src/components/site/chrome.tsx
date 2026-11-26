@@ -110,7 +110,10 @@ export function SiteHeader({
             alt="SuperTelque"
             width={528}
             height={438}
-            className="h-10 w-auto object-contain"
+            className={cn(
+              "h-10 w-auto object-contain",
+              light && heroInset && "rounded-md bg-white px-1",
+            )}
           />
         </Link>
         <nav className="hidden items-center gap-8 text-sm md:flex">
@@ -187,7 +190,9 @@ export function SiteHeader({
                 className={cn(
                   "rounded-full px-4 py-2 text-sm font-medium transition-colors",
                   light
-                    ? "bg-gold text-ink hover:bg-ink-foreground"
+                    ? heroInset
+                      ? "bg-brand-yellow text-brand-black hover:bg-white"
+                      : "bg-gold text-ink hover:bg-ink-foreground"
                     : "bg-ink text-ink-foreground hover:bg-ink-soft",
                 )}
               >

@@ -45,6 +45,8 @@
   --color-green: var(--green);
   --color-blue: var(--blue);
   --color-lime: var(--lime);
+  --color-brand-yellow: #fed22f;
+  --color-brand-black: #151515;
 }
 
 :root {
@@ -270,12 +272,9 @@
   background: var(--image-overlay);
 }
 .hero-shade {
-  background: linear-gradient(
-    0deg,
-    oklch(0.13 0.025 165 / 96%) 0%,
-    oklch(0.13 0.025 165 / 72%) 45%,
-    oklch(0.13 0.025 165 / 48%) 100%
-  );
+  background:
+    linear-gradient(to top, #151515 0%, rgb(21 21 21 / 72%) 23%, transparent 60%),
+    linear-gradient(to right, #151515 0%, rgb(21 21 21 / 85%) 30%, transparent 76%);
 }
 .header-shadow {
   box-shadow: var(--shadow-header);
@@ -487,6 +486,15 @@
   }
 }
 @media (max-width: 767px) {
+  .hero-shade {
+    background: linear-gradient(
+      to bottom,
+      rgb(21 21 21 / 85%) 0%,
+      rgb(21 21 21 / 76%) 40%,
+      rgb(21 21 21 / 42%) 65%,
+      #151515 98%
+    );
+  }
   .home-hero-copy .display {
     font-size: 2rem;
   }
