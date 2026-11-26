@@ -165,7 +165,7 @@ function Contact() {
             STOP to cancel, HELP for help. Subject to TCPA (US). We do not sell your number.
           </p>
         </div>
-        <Reveal className="border-t-4 border-blue bg-stone p-8 md:p-12">
+        <Reveal className="border-t-4 border-gold bg-stone p-8 md:p-12">
           {sent ? (
             <div className="flex min-h-[420px] flex-col justify-center">
               <p className="eyebrow text-muted-foreground">Received</p>

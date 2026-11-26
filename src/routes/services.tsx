@@ -28,7 +28,6 @@ export const Route = createFileRoute("/services")({
   }),
   component: Services,
 });
-const accents = ["bg-green", "bg-blue", "bg-orange", "bg-green"];
 function Services() {
   return (
     <Page darkHeader>
@@ -80,8 +79,8 @@ function Services() {
                   h={1200}
                   className="h-full"
                 />
-                <div className={`service-photo-note ${accents[i]}`}>
-                  <p className="eyebrow opacity-75">From insight to execution</p>
+                <div className="service-photo-note">
+                  <p className="eyebrow text-gold">From insight to execution</p>
                   <p className="mt-3 text-sm font-medium">
                     {s.flow.map((step, k) => (
                       <span key={step}>
@@ -102,7 +101,7 @@ function Services() {
         </section>
       ))}
       <ExpandingImage src={photos.team} alt="Colleagues collaborating on a business strategy">
-        <p className="eyebrow text-lime">Connected by design</p>
+        <p className="eyebrow text-gold">Connected by design</p>
         <h2 className="h-section mt-5">People. Process. Automation.</h2>
         <p className="mt-5 max-w-lg">
           Assigned specialists and connected systems, working together inside the tools your team

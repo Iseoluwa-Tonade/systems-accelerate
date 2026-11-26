@@ -5,7 +5,7 @@ import type { InputHTMLAttributes, SelectHTMLAttributes, TextareaHTMLAttributes 
 const base =
   "mt-2 w-full border-0 border-b border-input bg-transparent py-2.5 text-base outline-none transition-colors placeholder:text-muted-foreground/60 focus:border-ink";
 
-const errorText = "mt-1.5 block font-mono text-[11px] text-red-500";
+const errorText = "mt-1.5 block font-mono text-[11px] text-destructive";
 
 export function Field({
   label,
@@ -62,7 +62,7 @@ export function SubmitButton({ busy, children }: { busy: boolean; children: stri
     <Button
       type="submit"
       disabled={busy}
-      className="h-auto group inline-flex items-center gap-3 rounded-full bg-ink px-7 py-3.5 text-sm font-medium text-ink-foreground transition-colors hover:bg-ink-soft disabled:opacity-60"
+      className="h-auto group inline-flex items-center gap-3 rounded-full bg-gold px-7 py-3.5 text-sm font-medium text-ink transition-colors hover:bg-gold-hover disabled:opacity-60"
     >
       {busy ? "Sending..." : children}
       <span aria-hidden className="transition-transform group-hover:translate-x-1">

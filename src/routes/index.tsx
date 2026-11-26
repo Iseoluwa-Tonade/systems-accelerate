@@ -70,17 +70,13 @@ function Home() {
         <section className="mx-auto max-w-6xl px-6 py-28">
           <div className="grid gap-16 md:grid-cols-[1fr_1.3fr]">
             <div className="md:sticky md:top-32 md:self-start">
-              <div className="flex gap-1.5" aria-hidden>
-                <span className="h-1.5 w-10 rounded-full bg-orange" />
-                <span className="h-1.5 w-10 rounded-full bg-green" />
-                <span className="h-1.5 w-10 rounded-full bg-blue" />
-              </div>
+              <div className="h-1.5 w-12 rounded-full bg-gold" aria-hidden />
               <p className="eyebrow mt-5 text-muted-foreground">The problem</p>
               <h2 className="h-section mt-5">
                 <MaskText text="Your business is growing." />{" "}
                 <MaskText
                   text="Why does everything feel harder?"
-                  className="text-blue"
+                  className="text-gold-ink"
                   delay={0.2}
                 />
               </h2>
@@ -91,18 +87,18 @@ function Home() {
                 </p>
               </Reveal>
               <Reveal delay={0.4}>
-                <div className="mt-10 grid max-w-sm grid-cols-3 overflow-hidden rounded-md text-ink-foreground">
-                  <div className="bg-orange p-5">
+                <div className="mt-10 grid max-w-sm grid-cols-3 gap-px overflow-hidden rounded-md border border-border bg-border text-ink">
+                  <div className="bg-gold-soft p-3 sm:p-5">
                     <p className="font-serif text-2xl font-semibold">4</p>
                     <p className="mt-1 text-xs opacity-85">services, one partner</p>
                   </div>
-                  <div className="bg-green p-5">
+                  <div className="bg-stone p-3 sm:p-5">
                     <p className="font-serif text-2xl font-semibold">
                       20<span className="text-sm">min</span>
                     </p>
                     <p className="mt-1 text-xs opacity-85">operations review</p>
                   </div>
-                  <div className="bg-blue p-5">
+                  <div className="bg-stone p-3 sm:p-5">
                     <p className="font-serif text-2xl font-semibold">2</p>
                     <p className="mt-1 text-xs opacity-85">ways to engage</p>
                   </div>
@@ -113,31 +109,21 @@ function Home() {
               <p className="eyebrow mb-4 flex justify-between text-muted-foreground">
                 <span>If this sounds familiar</span>
               </p>
-              {problems.map(([p, s], i) => {
-                const accent = [
-                  "text-orange border-orange/40 hover:border-orange",
-                  "text-blue border-blue/40 hover:border-blue",
-                  "text-green border-green/40 hover:border-green",
-                  "text-orange border-orange/40 hover:border-orange",
-                ][i % 4];
-                return (
-                  <Reveal key={p} delay={i * 0.06} y={16}>
-                    <div
-                      className={`group flex flex-col items-start justify-between gap-3 border-t-2 py-6 transition-all duration-500 sm:flex-row sm:items-baseline sm:gap-6 ${accent}`}
-                    >
-                      <p className="flex items-baseline gap-4 font-serif text-xl font-light leading-snug transition-transform duration-500 group-hover:translate-x-2">
-                        <span className="font-mono text-xs font-semibold">
-                          {String(i + 1).padStart(2, "0")}
-                        </span>
-                        <span className="text-ink">{p}</span>
-                      </p>
-                      <p className="max-w-sm text-left text-sm text-muted-foreground transition-colors group-hover:text-ink">
-                        {s}
-                      </p>
-                    </div>
-                  </Reveal>
-                );
-              })}
+              {problems.map(([p, s], i) => (
+                <Reveal key={p} delay={i * 0.06} y={16}>
+                  <div className="group flex flex-col items-start justify-between gap-3 border-t border-border py-6 transition-colors duration-500 hover:border-gold-ink sm:flex-row sm:items-baseline sm:gap-6">
+                    <p className="flex items-baseline gap-4 font-serif text-xl font-light leading-snug transition-transform duration-500 group-hover:translate-x-2">
+                      <span className="font-mono text-xs font-semibold text-gold-ink">
+                        {String(i + 1).padStart(2, "0")}
+                      </span>
+                      <span className="text-ink">{p}</span>
+                    </p>
+                    <p className="max-w-sm text-left text-sm text-muted-foreground transition-colors group-hover:text-ink">
+                      {s}
+                    </p>
+                  </div>
+                </Reveal>
+              ))}
             </div>
           </div>
         </section>
@@ -181,7 +167,7 @@ function Home() {
               <div className="absolute inset-0 bg-ink/55" />
               <div className="absolute inset-0 image-shade" />
               <div className="relative">
-                <p className="eyebrow text-lime">{s.kind}</p>
+                <p className="eyebrow text-gold">{s.kind}</p>
                 <h3 className="mt-4 font-serif text-2xl font-semibold leading-tight md:text-3xl">
                   {s.title}
                 </h3>
@@ -234,7 +220,7 @@ function Home() {
                 <Link to="/case-studies" className="photo-tile block h-full">
                   <img src={casePhotos[i]} alt={`${c.sector} engagement`} loading="lazy" />
                   <div className="tile-copy">
-                    <p className="eyebrow text-lime">
+                    <p className="eyebrow text-gold">
                       {c.sector} · {c.stage}
                     </p>
                     <h3 className="mt-4">{c.headline}</h3>
@@ -266,7 +252,7 @@ function Home() {
       </section>
 
       <ExpandingImage src={photos.workplace} alt="A bright space for collaboration and strategy">
-        <p className="eyebrow text-lime">20 minutes · Remote · No obligation</p>
+        <p className="eyebrow text-gold">20 minutes · Remote · No obligation</p>
         <h2 className="h-section mt-5">Ready to stop running everything manually?</h2>
         <p className="mt-5 max-w-lg text-ink-foreground/85">
           Tell us what's taking too much time from your team. We'll discuss the workflow, identify
@@ -293,7 +279,7 @@ function Method() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 60%", "end 60%"] });
   const h = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
   return (
-    <section className="relative z-10 bg-blue text-ink-foreground graphic-lines">
+    <section className="relative z-10 bg-ink-soft text-ink-foreground graphic-lines">
       <div ref={ref} className="mx-auto grid max-w-6xl gap-16 px-6 py-32 md:grid-cols-[1fr_1.3fr]">
         <div className="md:sticky md:top-32 md:self-start">
           <p className="eyebrow text-gold">How we work</p>
@@ -343,7 +329,7 @@ function HeroArc() {
               ? {}
               : { left: inset, right: inset, bottom: inset, top: inset, borderRadius: radius }
           }
-          className="absolute inset-0 overflow-hidden bg-brand-black text-white"
+          className="absolute inset-0 overflow-hidden bg-ink text-ink-foreground"
         >
           <img
             src={heroImage}
@@ -354,7 +340,7 @@ function HeroArc() {
           <div className="absolute inset-0 hero-shade" />
           <div className="home-hero-copy relative z-10 mx-auto max-w-6xl px-6 pt-[max(105px,17svh)]">
             <Reveal>
-              <p className="eyebrow text-brand-yellow">Revenue · Operations · AI</p>
+              <p className="eyebrow text-gold">Revenue · Operations · AI</p>
             </Reveal>
             <Reveal delay={0.1}>
               <h1 className="display mt-5 max-w-2xl">
@@ -369,9 +355,7 @@ function HeroArc() {
                 department.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <Cta to="/book" className="bg-brand-yellow text-brand-black hover:bg-white">
-                  Book an Operations Review
-                </Cta>
+                <Cta to="/book">Book an Operations Review</Cta>
                 <Cta to="/services" tone="ghost-light" className="hidden sm:inline-flex">
                   View services
                 </Cta>

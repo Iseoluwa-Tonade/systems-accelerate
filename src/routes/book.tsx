@@ -154,7 +154,7 @@ function Book() {
             </p>
           </div>
 
-          <Reveal className="border-t-4 border-orange bg-stone p-6 md:p-10">
+          <Reveal className="border-t-4 border-gold bg-stone p-6 md:p-10">
             {done ? (
               <div className="flex min-h-[480px] flex-col justify-center">
                 <p className="eyebrow text-muted-foreground">Requested</p>

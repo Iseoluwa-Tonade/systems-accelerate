@@ -14,7 +14,7 @@ export function EngagementModels() {
         <div className="mt-12 grid gap-12 md:grid-cols-2">
           {engagementModels.map((model, i) => (
             <Reveal key={model.title}>
-              <div className={`border-t-4 pt-7 ${i === 0 ? "border-green" : "border-blue"}`}>
+              <div className="border-t-4 border-gold pt-7">
                 <p className="eyebrow text-muted-foreground">{model.title}</p>
                 <h3 className="mt-4 text-2xl">{model.subtitle}</h3>
                 <p className="mt-5 max-w-lg text-muted-foreground">{model.body}</p>

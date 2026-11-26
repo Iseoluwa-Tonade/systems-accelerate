@@ -33,7 +33,7 @@ export function Cta({
   onClick?: () => void;
 }) {
   const tones = {
-    gold: "bg-gold text-ink hover:bg-ink-foreground",
+    gold: "bg-gold text-ink hover:bg-gold-hover",
     ink: "bg-ink text-ink-foreground hover:bg-ink-soft",
     ghost: "border border-ink/25 text-ink hover:border-ink",
     "ghost-light":
@@ -110,10 +110,7 @@ export function SiteHeader({
             alt="SuperTelque"
             width={528}
             height={438}
-            className={cn(
-              "h-10 w-auto object-contain",
-              light && heroInset && "rounded-md bg-white px-1",
-            )}
+            className={cn("h-10 w-auto object-contain", light && "rounded-md bg-paper px-1")}
           />
         </Link>
         <nav className="hidden items-center gap-8 text-sm md:flex">
@@ -187,14 +184,7 @@ export function SiteHeader({
             <Button variant="ghost" asChild className="h-auto p-0">
               <Link
                 to="/book"
-                className={cn(
-                  "rounded-full px-4 py-2 text-sm font-medium transition-colors",
-                  light
-                    ? heroInset
-                      ? "bg-brand-yellow text-brand-black hover:bg-white"
-                      : "bg-gold text-ink hover:bg-ink-foreground"
-                    : "bg-ink text-ink-foreground hover:bg-ink-soft",
-                )}
+                className="rounded-full bg-gold px-4 py-2 text-sm font-medium text-ink transition-colors hover:bg-gold-hover"
               >
                 Book a review
               </Link>
@@ -229,7 +219,7 @@ export function SiteHeader({
             onClick={() => setExploreOpen((value) => !value)}
             aria-expanded={exploreOpen}
             aria-controls="mobile-explore"
-            className="h-auto w-full justify-between border-b border-ink-line px-0 py-3 font-serif text-xl hover:bg-transparent hover:text-lime"
+            className="h-auto w-full justify-between border-b border-ink-line px-0 py-3 font-serif text-xl hover:bg-transparent hover:text-gold"
           >
             Explore
             <ChevronDown className={cn("transition-transform", exploreOpen && "rotate-180")} />
@@ -275,7 +265,7 @@ export function SiteHeader({
 /** Footer sits behind the page and is uncovered as the last section scrolls away. */
 export function SiteFooter() {
   return (
-    <footer className="sticky bottom-0 z-0 bg-green text-ink-foreground graphic-lines">
+    <footer className="sticky bottom-0 z-0 border-t-4 border-gold bg-ink text-ink-foreground graphic-lines">
       <div className="mx-auto max-w-6xl px-6 pb-10 pt-24">
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>

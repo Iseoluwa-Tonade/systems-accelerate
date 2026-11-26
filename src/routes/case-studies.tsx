@@ -26,7 +26,6 @@ export const Route = createFileRoute("/case-studies")({
   }),
   component: Cases,
 });
-const accents = ["bg-blue", "bg-orange", "bg-green"];
 function Cases() {
   return (
     <Page darkHeader>
@@ -64,7 +63,7 @@ function Cases() {
           </Reveal>
           <div className="case-outcomes">
             {c.outcomes.map(([value, label]) => (
-              <div key={label} className={accents[i]}>
+              <div key={label}>
                 <strong>{value}</strong>
                 <span>{label}</span>
               </div>
@@ -99,7 +98,7 @@ function Cases() {
         </section>
       ))}
       <ExpandingImage src={photos.team} alt="Business colleagues discussing a workflow">
-        <p className="eyebrow text-lime">Your next chapter</p>
+        <p className="eyebrow text-gold">Your next chapter</p>
         <h2 className="h-section mt-5">Recognise one of these? Let's look at yours.</h2>
         <Cta to="/book" className="mt-8">
           Book an Operations Review

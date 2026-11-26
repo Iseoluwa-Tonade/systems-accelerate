@@ -88,7 +88,7 @@ function About() {
                 "CRM, automation and AI-assisted processes that reduce manual work and keep everything running at scale.",
               ],
             ].map(([kind, title, body]) => (
-              <Reveal key={kind} className="border-t-2 border-orange pt-6">
+              <Reveal key={kind} className="border-t-2 border-gold pt-6">
                 <p className="eyebrow text-muted-foreground">{kind}</p>
                 <h3 className="mt-4 text-xl">{title}</h3>
                 <p className="mt-4 text-muted-foreground">{body}</p>
@@ -98,7 +98,7 @@ function About() {
         </div>
       </section>
 
-      <div className="relative z-10 rounded-t-[28px] bg-blue text-ink-foreground graphic-lines">
+      <div className="relative z-10 rounded-t-[28px] bg-ink-soft text-ink-foreground graphic-lines">
         <HorizontalRail
           heightVh={300}
           header={() => (
@@ -121,7 +121,7 @@ function About() {
               />
               <div className="absolute inset-0 image-shade" />
               <div className="relative">
-                <p className="eyebrow text-lime">0{i + 1}</p>
+                <p className="eyebrow text-gold">0{i + 1}</p>
                 <h3 className="mt-3 font-serif text-3xl font-semibold">{t}</h3>
                 <p className="mt-3 text-ink-foreground/85">{d}</p>
               </div>
@@ -149,7 +149,7 @@ function About() {
                     className="flex aspect-[4/3] items-center justify-center rounded-md bg-stone graphic-lines"
                     aria-label={`Photo awaiting approval for ${m.name}`}
                   >
-                    <span aria-hidden className="font-serif text-6xl text-green">
+                    <span aria-hidden className="font-serif text-6xl text-muted-foreground">
                       {m.name
                         .split(" ")
                         .map((part) => part[0])
@@ -157,8 +157,8 @@ function About() {
                     </span>
                   </div>
                   <h3 className="mt-5 font-serif text-xl font-semibold">{m.name}</h3>
-                  <p className="text-sm text-orange">{m.role}</p>
-                  <p className="mt-3 text-xs font-medium text-green">{m.specialties}</p>
+                  <p className="text-sm text-gold-ink">{m.role}</p>
+                  <p className="mt-3 text-xs font-medium text-muted-foreground">{m.specialties}</p>
                   <p className="mt-3 text-sm text-muted-foreground">{m.bio}</p>
                 </article>
               </Reveal>
@@ -170,7 +170,7 @@ function About() {
       <section className="relative z-10 -mt-8 rounded-t-[28px] bg-ink text-ink-foreground graphic-lines">
         <div className="mx-auto grid max-w-6xl gap-14 px-6 py-28 md:grid-cols-[0.85fr_1.15fr]">
           <div className="md:sticky md:top-28 md:self-start">
-            <p className="eyebrow text-lime">Questions</p>
+            <p className="eyebrow text-gold">Questions</p>
             <h2 className="h-section mt-4">Answers, before you ask.</h2>
             <p className="mt-6 max-w-xs text-ink-foreground/70">
               What business owners and operations leaders raise on the first call. If yours is not
@@ -184,8 +184,8 @@ function About() {
             {faqs.map(([q, a], i) => (
               <AccordionItem key={q} value={`faq-${i}`} className="faq-item">
                 <AccordionTrigger className="group gap-6 py-6 text-left font-medium hover:no-underline [&>svg]:hidden">
-                  <span className="flex items-baseline gap-5 font-serif text-lg leading-snug transition-colors duration-300 group-hover:text-lime md:text-2xl">
-                    <span className="eyebrow text-lime">0{i + 1}</span>
+                  <span className="flex items-baseline gap-5 font-serif text-lg leading-snug transition-colors duration-300 group-hover:text-gold md:text-2xl">
+                    <span className="eyebrow text-gold">0{i + 1}</span>
                     <span>{q}</span>
                   </span>
                   <span aria-hidden className="faq-mark" />
@@ -200,7 +200,7 @@ function About() {
       </section>
 
       <ExpandingImage src={photos.workplace} alt="A bright collaborative workplace">
-        <p className="eyebrow text-lime">Built together</p>
+        <p className="eyebrow text-gold">Built together</p>
         <h2 className="h-section mt-5">Senior thinking. Hands-on delivery.</h2>
       </ExpandingImage>
       <section className="relative z-10 -mt-8 rounded-t-[28px] bg-paper">
