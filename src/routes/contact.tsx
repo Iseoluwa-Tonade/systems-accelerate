@@ -156,8 +156,9 @@ function Contact() {
               </dd>
             </div>
             <div className="border-t border-border pt-4">
-              <dt className="text-muted-foreground">Office</dt>
-              <dd className="mt-1">Lagos, Nigeria - Remote-first</dd>
+              <dt className="text-muted-foreground">Offices</dt>
+              <dd className="mt-1">Nigeria</dd>
+              <dd>Wyoming, United States</dd>
             </div>
           </dl>
           <p className="mt-6 border-t border-border pt-4 text-[11px] leading-relaxed text-muted-foreground">

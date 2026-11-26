@@ -297,11 +297,11 @@ export function SiteFooter() {
             ]}
           />
           <div>
-            <p className="eyebrow text-ink-muted">Regions</p>
+            <p className="eyebrow text-ink-muted">Offices</p>
             <p className="mt-4 text-sm leading-7 text-ink-foreground/80">
-              United States
+              Nigeria
               <br />
-              Lagos, Nigeria
+              Wyoming, United States
               <br />
               Remote-first, global delivery
             </p>

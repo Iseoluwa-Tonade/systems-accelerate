@@ -34,7 +34,7 @@ export const Route = createFileRoute("/about")({
       { property: "og:title", content: "About — SuperTelque" },
       {
         property: "og:description",
-        content: "The company behind your operations. United States · Lagos · Remote-first.",
+        content: "The company behind your operations, with offices in Nigeria and Wyoming, USA.",
       },
     ],
   }),
@@ -221,11 +221,11 @@ function About() {
             </ul>
           </div>
           <div>
-            <p className="eyebrow text-muted-foreground">Footprint</p>
+            <p className="eyebrow text-muted-foreground">Our offices</p>
             <Reveal>
               <p className="mt-6 text-lg leading-relaxed">
-                Teams in the United States and Lagos, Nigeria, delivering remotely for clients
-                worldwide. We work inside your tools and your time zone.
+                We have offices in Nigeria and Wyoming, United States, and work remotely with
+                clients worldwide. We work inside your tools and your time zone.
               </p>
               <Cta to="/contact" tone="ink" className="mt-10">
                 Talk to the team

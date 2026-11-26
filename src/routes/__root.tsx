@@ -145,6 +145,20 @@ function RootShell({ children }: { children: ReactNode }) {
                 "SuperTelque combines experienced people, structured processes, automation and AI to run the sales and operational workflows that help growing businesses move forward.",
               email: "support@supertelque.com",
               foundingLocation: { "@type": "Place", addressCountry: "US" },
+              location: [
+                {
+                  "@type": "Place",
+                  address: { "@type": "PostalAddress", addressCountry: "NG" },
+                },
+                {
+                  "@type": "Place",
+                  address: {
+                    "@type": "PostalAddress",
+                    addressRegion: "Wyoming",
+                    addressCountry: "US",
+                  },
+                },
+              ],
               areaServed: [
                 { "@type": "Country", name: "United States" },
                 { "@type": "Country", name: "Canada" },
