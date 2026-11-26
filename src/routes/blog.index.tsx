@@ -47,16 +47,18 @@ function Blog() {
         <div className="flex flex-wrap items-center justify-between gap-6 border-b border-border pb-7">
           <h2 className="text-2xl">Latest insights</h2>
           <div className="flex flex-wrap gap-2" aria-label="Article categories">
-            {["All insights", ...articles.map((article) => article.category)].map((value) => (
-              <Button
-                key={value}
-                variant={category === value ? "default" : "ghost"}
-                aria-pressed={category === value}
-                onClick={() => setCategory(value)}
-              >
-                {value}
-              </Button>
-            ))}
+            {["All insights", ...new Set(articles.map((article) => article.category))].map(
+              (value) => (
+                <Button
+                  key={value}
+                  variant={category === value ? "default" : "ghost"}
+                  aria-pressed={category === value}
+                  onClick={() => setCategory(value)}
+                >
+                  {value}
+                </Button>
+              ),
+            )}
           </div>
         </div>
         <div className="mt-10 grid gap-x-8 gap-y-12 md:grid-cols-3">

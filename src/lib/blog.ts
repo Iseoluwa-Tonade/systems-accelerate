@@ -9,8 +9,47 @@ export type Article = {
   sections: { title: string; paragraphs: string[] }[];
 };
 
-// Editorial guidance, not claims of client results or invented company history.
 export const articles: Article[] = [
+  {
+    slug: "how-we-use-ai",
+    title: "How we use AI at Supertelque",
+    category: "Automation & AI",
+    excerpt:
+      "See how AI helps our teams work through sales inquiries, customer requests and back-office tasks, and where a person takes over.",
+    image: photos.workplace,
+    sections: [
+      {
+        title: "Give AI one job in the workflow",
+        paragraphs: [
+          "We start with a task the team can describe and check. AI is useful when the input is messy, such as an email, a call note or a long customer conversation. It can pull out the details that matter and prepare them for the next person. Workflow rules handle predictable steps such as assigning an owner, setting a due date or recording an approved update.",
+        ],
+      },
+      {
+        title: "Sales teams get the context they need to follow up",
+        paragraphs: [
+          "When a prospect submits an inquiry, AI can summarize the request, identify the service they’re asking about and draft a reply using approved service information. The CRM assigns the lead and creates the follow-up task. The sales owner checks the draft, confirms whether the lead is a fit and decides what to send.",
+        ],
+      },
+      {
+        title: "Customer teams pick up conversations faster",
+        paragraphs: [
+          "If a customer has already emailed twice about a booking change, AI can summarize what they asked for, what the previous agent promised and what’s still unresolved. A support agent checks the booking details and confirms the change. Complaints, refunds and policy exceptions go to the person authorized to handle them.",
+        ],
+      },
+      {
+        title: "Operations teams spend less time sorting information",
+        paragraphs: [
+          "AI can turn meeting notes into proposed tasks or draft a weekly update from a CRM export. The person responsible for the process checks owners and due dates against the notes, then verifies any figures against the source before the report is shared. If required information is missing, the workflow flags it for review.",
+        ],
+      },
+      {
+        title: "We test the output with the people who will use it",
+        paragraphs: [
+          "Before rolling out a workflow, we agree on what data the AI tool needs, how the team will check the output and who handles exceptions. We test a small batch of examples, including incomplete or ambiguous requests, and compare handling time, corrections and missed handoffs with the existing process. Those checks help us decide which steps are ready to automate and which still need a person.",
+        ],
+      },
+    ],
+  },
   {
     slug: "build-handover-or-build-manage",
     title: "Build & Handover or Build & Manage: which fits your business?",

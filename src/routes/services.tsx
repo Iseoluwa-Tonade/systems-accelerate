@@ -1,5 +1,5 @@
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { Page, PageIntro, Cta } from "@/components/site/chrome";
 import { Reveal, ExpandingImage, ParallaxImage } from "@/components/site/motion";
 import { EngagementModels } from "@/components/site/engagement-models";
@@ -107,6 +107,13 @@ function Services() {
           Assigned specialists and connected systems, working together inside the tools your team
           already uses.
         </p>
+        <Link
+          to="/blog/$slug"
+          params={{ slug: "how-we-use-ai" }}
+          className="link-underline mt-6 inline-flex items-center gap-2 text-sm font-medium text-gold"
+        >
+          How we use AI <ArrowUpRight aria-hidden className="size-4" />
+        </Link>
       </ExpandingImage>
       <EngagementModels />
     </Page>
